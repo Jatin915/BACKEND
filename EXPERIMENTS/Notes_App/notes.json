@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "title": "Grocery Lists",
+    "content": "Milk, Eggs, Bread, Butter"
+  },
+  {
+    "id": 2,
+    "title": "Meeting Notes",
+    "content": "Discuss project timeline and deliverables."
+  },
+  {
+    "id": 3,
+    "title": "Holiday Plans",
+    "content": "Visit the beach and go hiking."
+  },
+  {
+    "id": 4,
+    "title": "Company List",
+    "content": "Google, Meta, Netflix, Amazon, Microsoft"
+  }
+]

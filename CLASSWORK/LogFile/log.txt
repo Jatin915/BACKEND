@@ -1,0 +1,5 @@
+new log - function toISOString() { [native code] } | Method - POST | URL - /msg | Body - Hello
+new log - function toISOString() { [native code] } | Method - GET | URL - / | Body - 
+new log - function toISOString() { [native code] } | Method - GET | URL - / | Body - 
+new log - function toISOString() { [native code] } | Method - GET | URL - / | Body - 
+new log - function toISOString() { [native code] } | Method - GET | URL - /favicon.ico | Body - 
